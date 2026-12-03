@@ -12,7 +12,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-    <link rel="stylesheet" href="css/style.css?v=4" />
+    <link rel="stylesheet" href="css/style.css?v=24" />
   </head>
   <body>
     <div class="ticker">
@@ -35,7 +35,20 @@
         <nav class="nav">
           <a class="is-active" href="about.html">About</a>
           <a href="team.html">Team</a>
-          <a href="services.html">Services</a>
+          <div class="nav-dropdown">
+            <a href="services.html">Services <i class="fa-solid fa-chevron-down"></i></a>
+            <div class="dropdown-menu">
+              <a href="services.html?service=0"><span>01</span> Audit &amp; Assurance</a>
+              <a href="services.html?service=1"><span>02</span> Tax Advisory</a>
+              <a href="services.html?service=2"><span>03</span> Overseas Operations</a>
+              <a href="services.html?service=3"><span>04</span> Risk Advisory</a>
+              <a href="services.html?service=4"><span>05</span> Management Advisory</a>
+              <a href="services.html?service=5"><span>06</span> Financial Advisory</a>
+              <a href="services.html?service=6"><span>07</span> Fund Raising Support</a>
+              <a href="services.html?service=7"><span>08</span> Transaction Advisory</a>
+              <a href="services.html?service=8"><span>09</span> Corporate Compliance</a>
+            </div>
+          </div>
           <a href="contact.html">Contact</a>
           <a class="nav-cta" href="contact.html">Get In Touch</a>
         </nav>
@@ -51,20 +64,27 @@
       <div class="scroll-progress" aria-hidden="true"></div>
     </header>
 
-    <section class="screen-section section-soft">
-      <div class="wrap">
-        <div class="page-hero-grid" style="margin-bottom: 36px;">
-          <div>
-            <h1>Let's Start a <em>Conversation</em></h1>
-            <p>We're here to help you move forward with confidence.</p>
+    <section class="home-hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Let's Start a <em>Conversation</em></h1>
+          <p>We're here to help you move forward with confidence.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#aboutStory">Our Story</a>
+            <a class="btn btn-ghost" href="contact.html">Get in Touch</a>
           </div>
+        </div>
+        <div class="hero-visual">
           <img
-            class="page-hero-img"
             src="images/hero-office.jpg"
             alt="Gajendra V Jain & Associates LLP boardroom"
           />
         </div>
+      </div>
+    </section>
 
+    <section class="screen-section story-screen" id="aboutStory">
+      <div class="wrap">
         <div class="stats-strip" data-reveal>
           <div class="stat">
             <div class="stat-number"><span class="counting" data-target="15">0</span>+</div>
@@ -87,11 +107,8 @@
             <p class="stat-desc">Practical, result-oriented solutions built on trust</p>
           </div>
         </div>
-      </div>
-    </section>
 
-    <section class="screen-section">
-      <div class="wrap story" data-reveal>
+        <div class="story" data-reveal>
         <div class="story-media">
           <img src="images/story-practice.jpg" alt="Gajendra V Jain &amp; Associates LLP About Image" />
           <div class="story-badge">
@@ -112,21 +129,108 @@
           </p>
           <div class="signature">GVJ &amp; Associates, 2011</div>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="screen-section section-warm">
-      <div class="wrap vm" data-reveal>
-        <article class="vm-card">
-          <i class="fa-solid fa-eye"></i>
-          <h3>Our Vision</h3>
-          <p>To be a trusted professional services firm, recognized for excellence, integrity, and innovative solutions that empower businesses to achieve sustainable growth and long-term success.</p>
-        </article>
-        <article class="vm-card">
-          <i class="fa-solid fa-bullseye"></i>
-          <h3>Our Mission</h3>
-          <p>To empower businesses with practical financial, tax, and business solutions while upholding the highest standards of ethics and excellence.</p>
-        </article>
+    <section class="screen-section">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <h2>Our Vision &amp; <em>Mission</em></h2>
+          </div>
+          <p>The purpose and standards that guide every client engagement.</p>
+        </div>
+        <div class="vm" data-reveal>
+          <article class="vm-card vm-card--vision">
+            <div class="vm-card-top">
+              <i class="fa-solid fa-eye"></i>
+              <span class="vm-num">01</span>
+            </div>
+            <div>
+              <h3>Our Vision</h3>
+              <p>To be a trusted professional services firm, recognized for excellence, integrity, and innovative solutions that empower businesses to achieve sustainable growth and long-term success.</p>
+            </div>
+          </article>
+          <article class="vm-card vm-card--mission">
+            <div class="vm-card-top">
+              <i class="fa-solid fa-bullseye"></i>
+              <span class="vm-num">02</span>
+            </div>
+            <div>
+              <h3>Our Mission</h3>
+              <p>To empower businesses with practical financial, tax, and business solutions while upholding the highest standards of ethics and excellence.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen-section">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <h2>How We <em>Work</em></h2>
+          </div>
+          <p>Partner-led execution built on confidentiality, precision, and long-term perspective.</p>
+        </div>
+        <div class="principles-grid" data-reveal>
+          <article class="principle">
+            <span class="principle-num">01</span>
+            <h3>Ethical Integrity</h3>
+            <p>Every audit, tax opinion, and advisory engagement is anchored in independence, strict client confidentiality, and professional transparency.</p>
+          </article>
+          <article class="principle">
+            <span class="principle-num">02</span>
+            <h3>Regulatory Precision</h3>
+            <p>We stay ahead of evolving Income Tax, GST, MCA, and FEMA requirements so your business stays compliant without operational disruption.</p>
+          </article>
+          <article class="principle">
+            <span class="principle-num">03</span>
+            <h3>Partner-Led Advisory</h3>
+            <p>Senior Chartered Accountants remain directly involved from planning through execution, delivering practical recommendations tailored to your goals.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen-section">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <h2>A Legacy of <em>Trust</em> Since 2011</h2>
+          </div>
+          <p>Over a decade of steady growth alongside the businesses we serve.</p>
+        </div>
+        <div class="milestones-grid" data-reveal>
+          <article class="milestone">
+            <div class="milestone-year">2011</div>
+            <h3>Foundation</h3>
+            <p>Commenced Chartered Accountancy practice with a commitment to ethical, client-centric financial and tax advisory.</p>
+          </article>
+          <article class="milestone">
+            <div class="milestone-year">12+</div>
+            <h3>Sectors Served</h3>
+            <p>Expanded across manufacturing, banking, real estate, healthcare, IT, textiles, and emerging startups across India.</p>
+          </article>
+          <article class="milestone">
+            <div class="milestone-year">2024</div>
+            <h3>Leadership Growth</h3>
+            <p>Strengthened Audit &amp; Assurance and Financial Advisory leadership with new partner induction and multidisciplinary capabilities.</p>
+          </article>
+          <article class="milestone">
+            <div class="milestone-year">1,200+</div>
+            <h3>Clients Guided</h3>
+            <p>Supporting corporate and non-corporate clients with end-to-end audit, tax litigation, Virtual CFO, and compliance solutions.</p>
+          </article>
+        </div>
+        <div class="about-cta-band" data-reveal>
+          <div>
+            <h2>Ready to Move Forward With <em>Confidence</em>?</h2>
+            <p>Connect with our partners to discuss audit, taxation, compliance, or strategic advisory for your business.</p>
+          </div>
+          <a class="btn btn-primary" href="contact.html">Get in Touch</a>
+        </div>
       </div>
     </section>
 
@@ -175,8 +279,16 @@
           </ul>
         </div>
       </div>
-      <div class="footer-bottom"><div class="wrap">Â© 2026 Gajendra V Jain &amp; Associates LLP. All rights reserved. Chartered Accountants.</div></div>
+      <div class="footer-bottom">
+      <div class="wrap">
+        <span>© 2026 Gajendra V Jain &amp; Associates LLP. All rights reserved. Chartered Accountants.</span>
+        <div class="footer-legal">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
     </footer>
-    <script src="js/main.js?v=2"></script>
+    <script src="js/main.js?v=7"></script>
   </body>
 </html>

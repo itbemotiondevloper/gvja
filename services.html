@@ -12,7 +12,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-    <link rel="stylesheet" href="css/style.css?v=14" />
+    <link rel="stylesheet" href="css/style.css?v=24" />
   </head>
   <body>
     <div class="ticker">
@@ -35,7 +35,20 @@
         <nav class="nav">
           <a href="about.html">About</a>
           <a href="team.html">Team</a>
-          <a class="is-active" href="services.html">Services</a>
+          <div class="nav-dropdown">
+            <a class="is-active" href="services.html">Services <i class="fa-solid fa-chevron-down"></i></a>
+            <div class="dropdown-menu">
+              <a href="services.html?service=0"><span>01</span> Audit &amp; Assurance</a>
+              <a href="services.html?service=1"><span>02</span> Tax Advisory</a>
+              <a href="services.html?service=2"><span>03</span> Overseas Operations</a>
+              <a href="services.html?service=3"><span>04</span> Risk Advisory</a>
+              <a href="services.html?service=4"><span>05</span> Management Advisory</a>
+              <a href="services.html?service=5"><span>06</span> Financial Advisory</a>
+              <a href="services.html?service=6"><span>07</span> Fund Raising Support</a>
+              <a href="services.html?service=7"><span>08</span> Transaction Advisory</a>
+              <a href="services.html?service=8"><span>09</span> Corporate Compliance</a>
+            </div>
+          </div>
           <a href="contact.html">Contact</a>
           <a class="nav-cta" href="contact.html">Get In Touch</a>
         </nav>
@@ -84,12 +97,13 @@
         <div class="services-bento" data-reveal>
           <article class="service-card" data-category="audit-tax" data-num="01">
             <div>
-              <div class="service-card-top">
-                <span class="service-num">01</span>
-                <div class="service-card-icon"><i class="fa-solid fa-file-shield"></i></div>
+              <div class="service-card-media">
+                <img src="images/story-practice.jpg" alt="Audit and Assurance Services" loading="lazy" />
               </div>
-              <h3>Audit &amp; Assurance Services</h3>
-              <p>Statutory, Tax, and Internal Audits with GST Audit, Stock &amp; Inventory Audit, and Compliance Review — building transparency and stakeholder confidence.</p>
+              <div class="service-card-body">
+                <h3>Audit &amp; Assurance Services</h3>
+                <p>Statutory, Tax, and Internal Audits with GST Audit, Stock &amp; Inventory Audit, and Compliance Review — building transparency and stakeholder confidence.</p>
+              </div>
             </div>
             <div class="service-card-foot">
               <span>Explore Scope</span>
@@ -116,12 +130,13 @@
 
           <article class="service-card" data-category="audit-tax" data-num="02">
             <div>
-              <div class="service-card-top">
-                <span class="service-num">02</span>
-                <div class="service-card-icon"><i class="fa-solid fa-calculator"></i></div>
+              <div class="service-card-media">
+                <img src="images/services-ca-hero.jpg" alt="Tax Advisory Services" loading="lazy" />
               </div>
-              <h3>Tax Advisory Services</h3>
-              <p>Income Tax and GST planning, return filing, TDS compliance, and expert representation before tax authorities for notices and litigation.</p>
+              <div class="service-card-body">
+                <h3>Tax Advisory Services</h3>
+                <p>Income Tax and GST planning, return filing, TDS compliance, and expert representation before tax authorities for notices and litigation.</p>
+              </div>
             </div>
             <div class="service-card-foot">
               <span>Explore Scope</span>
@@ -147,12 +162,13 @@
 
           <article class="service-card" data-category="advisory" data-num="03">
             <div>
-              <div class="service-card-top">
-                <span class="service-num">03</span>
-                <div class="service-card-icon"><i class="fa-solid fa-earth-americas"></i></div>
+              <div class="service-card-media">
+                <img src="images/ind-realestate.jpg" alt="Overseas Operations Advisory" loading="lazy" />
               </div>
-              <h3>Overseas Operations Advisory</h3>
-              <p>Guidance on overseas business setup, cross-border tax compliance, FEMA &amp; RBI advisory, and international business structuring.</p>
+              <div class="service-card-body">
+                <h3>Overseas Operations Advisory</h3>
+                <p>Guidance on overseas business setup, cross-border tax compliance, FEMA &amp; RBI advisory, and international business structuring.</p>
+              </div>
             </div>
             <div class="service-card-foot">
               <span>Explore Scope</span>
@@ -177,12 +193,13 @@
 
           <article class="service-card" data-category="advisory" data-num="04">
             <div>
-              <div class="service-card-top">
-                <span class="service-num">04</span>
-                <div class="service-card-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+              <div class="service-card-media">
+                <img src="images/hero-office.jpg" alt="Risk Advisory" loading="lazy" />
               </div>
-              <h3>Risk Advisory</h3>
-              <p>Business risk assessment, internal control review, fraud risk evaluation, and governance advisory to protect and strengthen your business.</p>
+              <div class="service-card-body">
+                <h3>Risk Advisory</h3>
+                <p>Business risk assessment, internal control review, fraud risk evaluation, and governance advisory to protect and strengthen your business.</p>
+              </div>
             </div>
             <div class="service-card-foot">
               <span>Explore Scope</span>
@@ -207,12 +224,13 @@
 
           <article class="service-card" data-category="advisory" data-num="05">
             <div>
-              <div class="service-card-top">
-                <span class="service-num">05</span>
-                <div class="service-card-icon"><i class="fa-solid fa-chart-line"></i></div>
+              <div class="service-card-media">
+                <img src="images/services-advisory.jpg" alt="Management Advisory" loading="lazy" />
               </div>
-              <h3>Management Advisory</h3>
-              <p>Business planning, process improvement, cost optimization, and performance analysis to support sustainable growth.</p>
+              <div class="service-card-body">
+                <h3>Management Advisory</h3>
+                <p>Business planning, process improvement, cost optimization, and performance analysis to support sustainable growth.</p>
+              </div>
             </div>
             <div class="service-card-foot">
               <span>Explore Scope</span>
@@ -237,12 +255,13 @@
 
           <article class="service-card" data-category="advisory" data-num="06">
             <div>
-              <div class="service-card-top">
-                <span class="service-num">06</span>
-                <div class="service-card-icon"><i class="fa-solid fa-coins"></i></div>
+              <div class="service-card-media">
+                <img src="images/ind-financial.jpg" alt="Financial Advisory" loading="lazy" />
               </div>
-              <h3>Financial Advisory</h3>
-              <p>Financial planning, analysis, and cash flow management along with project finance and business restructuring advisory.</p>
+              <div class="service-card-body">
+                <h3>Financial Advisory</h3>
+                <p>Financial planning, analysis, and cash flow management along with project finance and business restructuring advisory.</p>
+              </div>
             </div>
             <div class="service-card-foot">
               <span>Explore Scope</span>
@@ -267,12 +286,13 @@
 
           <article class="service-card" data-category="growth" data-num="07">
             <div>
-              <div class="service-card-top">
-                <span class="service-num">07</span>
-                <div class="service-card-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+              <div class="service-card-media">
+                <img src="images/ind-banking.jpg" alt="Fund Raising Support" loading="lazy" />
               </div>
-              <h3>Fund Raising Support</h3>
-              <p>Complete assistance with bank loans, investor &amp; equity funding, project reports, financial projections, and due diligence.</p>
+              <div class="service-card-body">
+                <h3>Fund Raising Support</h3>
+                <p>Complete assistance with bank loans, investor &amp; equity funding, project reports, financial projections, and due diligence.</p>
+              </div>
             </div>
             <div class="service-card-foot">
               <span>Explore Scope</span>
@@ -297,12 +317,13 @@
 
           <article class="service-card" data-category="growth" data-num="08">
             <div>
-              <div class="service-card-top">
-                <span class="service-num">08</span>
-                <div class="service-card-icon"><i class="fa-solid fa-handshake"></i></div>
+              <div class="service-card-media">
+                <img src="images/contact-ca-hero.jpg" alt="Transaction Advisory Services" loading="lazy" />
               </div>
-              <h3>Transaction Advisory Services</h3>
-              <p>Expert guidance on M&amp;A, business valuation, due diligence, and deal structuring — from planning to successful closure.</p>
+              <div class="service-card-body">
+                <h3>Transaction Advisory Services</h3>
+                <p>Expert guidance on M&amp;A, business valuation, due diligence, and deal structuring — from planning to successful closure.</p>
+              </div>
             </div>
             <div class="service-card-foot">
               <span>Explore Scope</span>
@@ -326,12 +347,13 @@
 
           <article class="service-card" data-category="growth" data-num="09">
             <div>
-              <div class="service-card-top">
-                <span class="service-num">09</span>
-                <div class="service-card-icon"><i class="fa-solid fa-building-columns"></i></div>
+              <div class="service-card-media">
+                <img src="images/ind-startups.jpg" alt="Corporate and Regulatory Compliance" loading="lazy" />
               </div>
-              <h3>Corporate &amp; Regulatory Compliance</h3>
-              <p>Company &amp; LLP Incorporation, Partnership &amp; Proprietorship Registration, and complete ROC compliance including filings and DIN/DSC services.</p>
+              <div class="service-card-body">
+                <h3>Corporate &amp; Regulatory Compliance</h3>
+                <p>Company &amp; LLP Incorporation, Partnership &amp; Proprietorship Registration, and complete ROC compliance including filings and DIN/DSC services.</p>
+              </div>
             </div>
             <div class="service-card-foot">
               <span>Explore Scope</span>
@@ -417,8 +439,16 @@
           </ul>
         </div>
       </div>
-      <div class="footer-bottom"><div class="wrap">© 2026 Gajendra V Jain &amp; Associates LLP. All rights reserved. Chartered Accountants.</div></div>
+      <div class="footer-bottom">
+      <div class="wrap">
+        <span>� 2026 Gajendra V Jain &amp; Associates LLP. All rights reserved. Chartered Accountants.</span>
+        <div class="footer-legal">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
     </footer>
-    <script src="js/main.js?v=6"></script>
+    <script src="js/main.js?v=7"></script>
   </body>
 </html>

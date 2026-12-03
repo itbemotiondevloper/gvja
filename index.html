@@ -12,7 +12,7 @@
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <link rel="stylesheet" href="css/style.css?v=8" />
+  <link rel="stylesheet" href="css/style.css?v=24" />
 </head>
 
 <body>
@@ -37,7 +37,20 @@
       <nav class="nav">
         <a href="about.html">About</a>
         <a href="team.html">Team</a>
-        <a href="services.html">Services</a>
+        <div class="nav-dropdown">
+          <a href="services.html">Services <i class="fa-solid fa-chevron-down"></i></a>
+          <div class="dropdown-menu">
+            <a href="services.html?service=0"><span>01</span> Audit &amp; Assurance</a>
+            <a href="services.html?service=1"><span>02</span> Tax Advisory</a>
+            <a href="services.html?service=2"><span>03</span> Overseas Operations</a>
+            <a href="services.html?service=3"><span>04</span> Risk Advisory</a>
+            <a href="services.html?service=4"><span>05</span> Management Advisory</a>
+            <a href="services.html?service=5"><span>06</span> Financial Advisory</a>
+            <a href="services.html?service=6"><span>07</span> Fund Raising Support</a>
+            <a href="services.html?service=7"><span>08</span> Transaction Advisory</a>
+            <a href="services.html?service=8"><span>09</span> Corporate Compliance</a>
+          </div>
+        </div>
         <a href="contact.html">Contact</a>
         <a class="nav-cta" href="contact.html">Get In Touch</a>
       </nav>
@@ -154,18 +167,18 @@
         </p>
       </div>
       <div class="industries" data-reveal>
-        <div class="industry"><i class="fa-solid fa-car"></i><span>Automobiles</span></div>
-        <div class="industry"><i class="fa-solid fa-cart-shopping"></i><span>Consumer Goods</span></div>
-        <div class="industry"><i class="fa-solid fa-leaf"></i><span>Energy &amp; Environment</span></div>
-        <div class="industry"><i class="fa-solid fa-hand-holding-dollar"></i><span>Financial Services</span></div>
-        <div class="industry"><i class="fa-solid fa-building-columns"></i><span>Banking &amp; NBFC</span></div>
-        <div class="industry"><i class="fa-solid fa-industry"></i><span>Manufacturing</span></div>
-        <div class="industry"><i class="fa-solid fa-store"></i><span>Retail / Wholesale Trading</span></div>
-        <div class="industry"><i class="fa-solid fa-city"></i><span>Real Estate</span></div>
-        <div class="industry"><i class="fa-solid fa-heart-pulse"></i><span>Healthcare</span></div>
-        <div class="industry"><i class="fa-solid fa-laptop-code"></i><span>Information Technology</span></div>
-        <div class="industry"><i class="fa-solid fa-shirt"></i><span>Textile &amp; Apparel</span></div>
-        <div class="industry"><i class="fa-solid fa-rocket"></i><span>Startups &amp; SMEs</span></div>
+        <div class="industry"><img src="images/ind-automobiles.jpg" alt="Automobiles" loading="lazy" /><span>Automobiles</span></div>
+        <div class="industry"><img src="images/ind-consumer.jpg" alt="Consumer Goods" loading="lazy" /><span>Consumer Goods</span></div>
+        <div class="industry"><img src="images/ind-energy.jpg" alt="Energy and Environment" loading="lazy" /><span>Energy &amp; Environment</span></div>
+        <div class="industry"><img src="images/ind-financial.jpg" alt="Financial Services" loading="lazy" /><span>Financial Services</span></div>
+        <div class="industry"><img src="images/ind-banking.jpg" alt="Banking and NBFC" loading="lazy" /><span>Banking &amp; NBFC</span></div>
+        <div class="industry"><img src="images/ind-manufacturing.jpg" alt="Manufacturing" loading="lazy" /><span>Manufacturing</span></div>
+        <div class="industry"><img src="images/ind-retail.jpg" alt="Retail and Wholesale Trading" loading="lazy" /><span>Retail / Wholesale Trading</span></div>
+        <div class="industry"><img src="images/ind-realestate.jpg" alt="Real Estate" loading="lazy" /><span>Real Estate</span></div>
+        <div class="industry"><img src="images/ind-healthcare.jpg" alt="Healthcare" loading="lazy" /><span>Healthcare</span></div>
+        <div class="industry"><img src="images/ind-it.jpg" alt="Information Technology" loading="lazy" /><span>Information Technology</span></div>
+        <div class="industry"><img src="images/ind-textile.jpg" alt="Textile and Apparel" loading="lazy" /><span>Textile &amp; Apparel</span></div>
+        <div class="industry"><img src="images/ind-startups.jpg" alt="Startups and SMEs" loading="lazy" /><span>Startups &amp; SMEs</span></div>
       </div>
       <p class="industries-note">...and many more related industries across sectors</p>
     </div>
@@ -314,6 +327,7 @@
     </div>
   </section>
 
+  <!--
   <section class="screen-section section-soft">
     <div class="wrap">
       <div class="section-head" data-reveal>
@@ -532,6 +546,7 @@
       </div>
     </div>
   </section>
+  -->
 
   <footer class="site-footer">
     <div class="wrap footer-top">
@@ -594,11 +609,15 @@
     </div>
     <div class="footer-bottom">
       <div class="wrap">
-        Â© 2026 Gajendra V Jain &amp; Associates LLP. All rights reserved. Chartered Accountants.
+        <span>© 2026 Gajendra V Jain &amp; Associates LLP. All rights reserved. Chartered Accountants.</span>
+        <div class="footer-legal">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+        </div>
       </div>
     </div>
   </footer>
-  <script src="js/main.js?v=2"></script>
+  <script src="js/main.js?v=7"></script>
 </body>
 
 </html>

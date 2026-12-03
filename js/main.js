@@ -17,12 +17,14 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Header elevation & scroll-progress fallback for browsers without animation-timeline: scroll()
+  // Header elevation & scroll-progress fallback (rAF-throttled for smooth 60/120fps scroll)
   const header = document.querySelector(".site-header");
   const progressBar = document.querySelector(".scroll-progress");
   const supportsScrollTimeline = CSS.supports("animation-timeline: scroll()");
 
+  let scrollTicking = false;
   const updateScrollState = () => {
+    scrollTicking = false;
     if (header) {
       header.classList.toggle("is-scrolled", window.scrollY > 12);
     }
@@ -33,16 +35,21 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   };
 
-  window.addEventListener("scroll", updateScrollState, { passive: true });
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!scrollTicking) {
+        scrollTicking = true;
+        requestAnimationFrame(updateScrollState);
+      }
+    },
+    { passive: true }
+  );
   updateScrollState();
 
-  // Subtle scroll-reveal fallback when CSS View Timeline is not supported
-  const supportsViewTimeline = CSS.supports(
-    "(animation-timeline: view()) and (animation-range: entry)"
-  );
+  // Subtle one-shot scroll reveal (never stalls tall sections mid-fade)
   const prefersMotion = window.matchMedia("(prefers-reduced-motion: no-preference)").matches;
-
-  if (!supportsViewTimeline && prefersMotion) {
+  if (prefersMotion) {
     document.documentElement.classList.add("js-reveal");
     const revealTargets = document.querySelectorAll("[data-reveal]");
     const revealObserver = new IntersectionObserver(
@@ -53,7 +60,7 @@ document.addEventListener("DOMContentLoaded", () => {
           revealObserver.unobserve(entry.target);
         });
       },
-      { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
+      { threshold: 0.08, rootMargin: "0px 0px -24px 0px" }
     );
     revealTargets.forEach((el) => revealObserver.observe(el));
   }
@@ -108,7 +115,9 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     if (teamScrolly) {
+      let teamTicking = false;
       const syncTeamOnScroll = () => {
+        teamTicking = false;
         if (window.innerWidth <= 980) return;
         const rect = teamScrolly.getBoundingClientRect();
         const headerOffset = 110;
@@ -119,7 +128,16 @@ document.addEventListener("DOMContentLoaded", () => {
         setActiveMember(idx);
       };
 
-      window.addEventListener("scroll", syncTeamOnScroll, { passive: true });
+      window.addEventListener(
+        "scroll",
+        () => {
+          if (!teamTicking) {
+            teamTicking = true;
+            requestAnimationFrame(syncTeamOnScroll);
+          }
+        },
+        { passive: true }
+      );
       syncTeamOnScroll();
     }
   }

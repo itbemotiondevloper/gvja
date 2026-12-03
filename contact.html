@@ -12,7 +12,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-    <link rel="stylesheet" href="css/style.css?v=12" />
+    <link rel="stylesheet" href="css/style.css?v=24" />
   </head>
   <body>
     <div class="ticker">
@@ -35,7 +35,20 @@
         <nav class="nav">
           <a href="about.html">About</a>
           <a href="team.html">Team</a>
-          <a href="services.html">Services</a>
+          <div class="nav-dropdown">
+            <a href="services.html">Services <i class="fa-solid fa-chevron-down"></i></a>
+            <div class="dropdown-menu">
+              <a href="services.html?service=0"><span>01</span> Audit &amp; Assurance</a>
+              <a href="services.html?service=1"><span>02</span> Tax Advisory</a>
+              <a href="services.html?service=2"><span>03</span> Overseas Operations</a>
+              <a href="services.html?service=3"><span>04</span> Risk Advisory</a>
+              <a href="services.html?service=4"><span>05</span> Management Advisory</a>
+              <a href="services.html?service=5"><span>06</span> Financial Advisory</a>
+              <a href="services.html?service=6"><span>07</span> Fund Raising Support</a>
+              <a href="services.html?service=7"><span>08</span> Transaction Advisory</a>
+              <a href="services.html?service=8"><span>09</span> Corporate Compliance</a>
+            </div>
+          </div>
           <a class="is-active" href="contact.html">Contact</a>
           <a class="nav-cta" href="contact.html">Get In Touch</a>
         </nav>
@@ -67,9 +80,15 @@
         </div>
         <div class="hero-visual">
           <img
-            src="images/contact-ca-hero.jpg"
-            alt="Chartered Accountancy consultation suite at Gajendra V Jain & Associates LLP"
+            src="images/contact-lounge.jpg"
+            alt="Client reception lounge at Gajendra V Jain & Associates LLP"
           />
+          <div class="hero-caption">
+            <div>
+              <strong>Visit Our Office</strong>
+              <span>Unjha, Mehsana · Mon–Sat, 10 AM – 6 PM</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -86,8 +105,8 @@
 
           <img
             class="contact-photo"
-            src="images/contact-lounge.jpg"
-            alt="Client reception lounge at Gajendra V Jain & Associates LLP"
+            src="images/contact-ca-hero.jpg"
+            alt="Consultation suite at Gajendra V Jain & Associates LLP"
           />
 
           <div class="contact-info-item">
@@ -213,8 +232,16 @@
           </ul>
         </div>
       </div>
-      <div class="footer-bottom"><div class="wrap">© 2026 Gajendra V Jain &amp; Associates LLP. All rights reserved. Chartered Accountants.</div></div>
+      <div class="footer-bottom">
+      <div class="wrap">
+        <span>� 2026 Gajendra V Jain &amp; Associates LLP. All rights reserved. Chartered Accountants.</span>
+        <div class="footer-legal">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
     </footer>
-    <script src="js/main.js?v=2"></script>
+    <script src="js/main.js?v=7"></script>
   </body>
 </html>
